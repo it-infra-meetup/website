@@ -14,7 +14,7 @@
 set -euo pipefail
 
 # Must match the `container.image` digest in .github/workflows/vrt.yml.
-IMAGE="mcr.microsoft.com/playwright:v1.63.0-noble@sha256:eff16c30e6f3f4af0a03fa4b706120d5e9b0891c344a27d64559aff5900a4a27"
+IMAGE="mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199"
 
 docker run --rm \
   -e HOME=/root -e CI=1 \
