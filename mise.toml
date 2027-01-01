@@ -4,7 +4,7 @@ lefthook = "2.3.3"
 node = "24"
 pinact = "5.0.2"
 pnpm = "11"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 
 [settings]
 minimum_release_age = "3d"
